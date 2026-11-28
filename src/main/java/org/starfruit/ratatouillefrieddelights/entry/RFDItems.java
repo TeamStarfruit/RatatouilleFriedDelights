@@ -15,6 +15,7 @@ import org.starfruit.ratatouillefrieddelights.RatatouilleFriedDelights;
 import net.minecraft.world.item.Item;
 import org.starfruit.ratatouillefrieddelights.content.dipcup.*;
 import org.starfruit.ratatouillefrieddelights.content.food.DrinkableItem;
+import org.starfruit.ratatouillefrieddelights.content.food.RemainderConsumableItem;
 import org.starfruit.ratatouillefrieddelights.content.burger.BurgerContents;
 import org.starfruit.ratatouillefrieddelights.content.burger.BurgerItem;
 import org.starfruit.ratatouillefrieddelights.content.colafruit.ColaFruitItem;
@@ -68,25 +69,26 @@ public class RFDItems {
                     .build()))
             .register();
     public static final ItemEntry<SequencedAssemblyItem> UNPROCESSED_DUO_CHICKEN_BUCKET = RatatouilleFriedDelights.REGISTRATE.item("unprocessed_duo_chicken_bucket", SequencedAssemblyItem::new).register();
-    public static final ItemEntry<Item> ORIGINAL_CHICKEN_DRUMSTICK = RatatouilleFriedDelights.REGISTRATE.item("original_chicken_drumstick", Item::new).properties(p -> p.food(new FoodProperties.Builder()
+    public static final ItemEntry<RemainderConsumableItem> ORIGINAL_CHICKEN_DRUMSTICK = RatatouilleFriedDelights.REGISTRATE.item("original_chicken_drumstick", p -> new RemainderConsumableItem(p, () -> Items.BONE)).properties(p -> p.food(new FoodProperties.Builder()
                     .nutrition(7).saturationModifier(0.8f)
                     .alwaysEdible()
-                    .usingConvertsTo(Items.BONE)
                     .build()))
             .register();
     public static final ItemEntry<Item> BREADED_ORIGINAL_DRUMSTICK = RatatouilleFriedDelights.REGISTRATE.item("breaded_original_drumstick", Item::new).register();
     public static final ItemEntry<Item> BATTERED_ORIGINAL_DRUMSTICK = RatatouilleFriedDelights.REGISTRATE.item("battered_original_drumstick", Item::new).register();
-    public static final ItemEntry<Item> ORIGINAL_CHICKEN_KEEL = RatatouilleFriedDelights.REGISTRATE.item("original_chicken_keel", Item::new).properties(p -> p.food(new FoodProperties.Builder()
+    public static final ItemEntry<RemainderConsumableItem> ORIGINAL_CHICKEN_KEEL = RatatouilleFriedDelights.REGISTRATE.item("original_chicken_keel", p -> new RemainderConsumableItem(p, () -> Items.BONE)).properties(p -> p.food(new FoodProperties.Builder()
                     .nutrition(7).saturationModifier(0.8f)
                     .alwaysEdible()
-                    .usingConvertsTo(Items.BONE)
                     .build()))
             .register();
     public static final ItemEntry<Item> BREADED_ORIGINAL_KEEL = RatatouilleFriedDelights.REGISTRATE.item("breaded_original_keel", Item::new).register();
     public static final ItemEntry<Item> BATTERED_ORIGINAL_KEEL = RatatouilleFriedDelights.REGISTRATE.item("battered_original_keel", Item::new).register();
     public static final ItemEntry<Item> SECRET_SEASONING_POWDER = RatatouilleFriedDelights.REGISTRATE.item("secret_seasoning_powder", Item::new).register();
 
-    public static final ItemEntry<Item> BUTTER = RatatouilleFriedDelights.REGISTRATE.item("butter", Item::new).register();
+    public static final ItemEntry<Item> BUTTER = RatatouilleFriedDelights.REGISTRATE.item("butter", Item::new)
+            .tag(RFDTags.AllItemTags.BUTTER.tag)
+            .tag(RFDTags.AllItemTags.BUTTER_COMPAT.tag)
+            .register();
     public static final ItemEntry<Item> BREADCRUMB = RatatouilleFriedDelights.REGISTRATE.item("breadcrumb", Item::new).register();
 
     public static final ItemEntry<DipableItem> A_CHICKEN_NUGGET = RatatouilleFriedDelights.REGISTRATE.item("a_chicken_nugget",
@@ -254,10 +256,9 @@ public class RFDItems {
             .register();
     public static final ItemEntry<Item> TALL_CUP = RatatouilleFriedDelights.REGISTRATE.item("tall_cup", Item::new).register();
     public static final ItemEntry<Item> SHORT_CUP = RatatouilleFriedDelights.REGISTRATE.item("short_cup", Item::new).register();
-    public static final ItemEntry<DrinkableItem> COLA = RatatouilleFriedDelights.REGISTRATE.item("cola", DrinkableItem::new).properties(p -> p.food(new FoodProperties.Builder()
+    public static final ItemEntry<DrinkableItem> COLA = RatatouilleFriedDelights.REGISTRATE.item("cola", p -> new DrinkableItem(p, TALL_CUP)).properties(p -> p.food(new FoodProperties.Builder()
                     .nutrition(3).saturationModifier(0.2f)
                     .alwaysEdible()
-                    .usingConvertsTo(TALL_CUP.get()) // 喝完返还 tall_cup
                     .effect(() -> new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 20 * 20, 1), 1.0f)
                     .effect(() -> new MobEffectInstance(MobEffects.DIG_SPEED, 20 * 20, 1), 1.0f)
                     .effect(() -> new MobEffectInstance(MobEffects.JUMP, 20 * 20, 1), 1.0f)
@@ -265,16 +266,14 @@ public class RFDItems {
             .register();
     public static final ItemEntry<SequencedAssemblyItem> UNPROCESSED_COLA = RatatouilleFriedDelights.REGISTRATE.item("unprocessed_cola", SequencedAssemblyItem::new).register();
 
-    public static final ItemEntry<Item> ICE_CREAM = RatatouilleFriedDelights.REGISTRATE.item("ice_cream", Item::new).properties(p -> p.food(new FoodProperties.Builder()
+    public static final ItemEntry<RemainderConsumableItem> ICE_CREAM = RatatouilleFriedDelights.REGISTRATE.item("ice_cream", p -> new RemainderConsumableItem(p, SHORT_CUP)).properties(p -> p.food(new FoodProperties.Builder()
                     .nutrition(4).saturationModifier(0.6f)
                     .alwaysEdible()
-                    .usingConvertsTo(SHORT_CUP.get()) // 🆕 食用完返还 Short Cup
                     .build()))
             .register();
-    public static final ItemEntry<Item> CHOCOLATE_SUNDAE = RatatouilleFriedDelights.REGISTRATE.item("chocolate_sundae", Item::new).properties(p -> p.food(new FoodProperties.Builder()
+    public static final ItemEntry<RemainderConsumableItem> CHOCOLATE_SUNDAE = RatatouilleFriedDelights.REGISTRATE.item("chocolate_sundae", p -> new RemainderConsumableItem(p, SHORT_CUP)).properties(p -> p.food(new FoodProperties.Builder()
                     .nutrition(6).saturationModifier(0.8f)
                     .alwaysEdible()
-                    .usingConvertsTo(SHORT_CUP.get()) // 🆕 食用完返还 Short Cup
                     .build()))
             .register();
 

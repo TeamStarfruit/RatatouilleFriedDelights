@@ -86,64 +86,55 @@ public class RFDBlocks {
     public static final BlockEntry<RFDFlammableRotatedPillarBlock> COLA_LOG =
             RatatouilleFriedDelights.REGISTRATE
                     .block("cola_log", RFDFlammableRotatedPillarBlock::new)
-                    .tag(BlockTags.LOGS)
-                    .tag(BlockTags.LOGS_THAT_BURN)
-                    .tag(BlockTags.OVERWORLD_NATURAL_LOGS)
+                    .tag(RFDTags.AllBlockTags.COLA_LOGS.tag)
                     .initialProperties(() -> Blocks.OAK_LOG) // 拷贝属性
                     .properties(p -> p.strength(2.0F).sound(SoundType.WOOD)) // 可以额外改
                     .blockstate((c, p) -> p.axisBlock(c.getEntry())) //原木state注册
                     .transform(axeOnly())
                     .item()
-                    .tag(ItemTags.LOGS)
-                    .tag(ItemTags.LOGS_THAT_BURN)
+                    .tag(RFDTags.AllItemTags.COLA_LOGS.tag)
                     .build()
                     .register();
 
     public static final BlockEntry<RFDFlammableRotatedPillarBlock> COLA_WOOD =
             RatatouilleFriedDelights.REGISTRATE
                     .block("cola_wood", RFDFlammableRotatedPillarBlock::new)
-                    .tag(BlockTags.LOGS)
-                    .tag(BlockTags.LOGS_THAT_BURN)
-                    .tag(BlockTags.OVERWORLD_NATURAL_LOGS)
+                    .tag(RFDTags.AllBlockTags.COLA_LOGS.tag)
                     .initialProperties(() -> Blocks.OAK_WOOD) // 拷贝属性
                     .properties(p -> p.strength(2.0F).sound(SoundType.WOOD)) // 可以额外改
                     .transform(axeOnly())
                     .item()
-                    .tag(ItemTags.LOGS)
-                    .tag(ItemTags.LOGS_THAT_BURN)
+                    .tag(RFDTags.AllItemTags.COLA_LOGS.tag)
                     .build()
                     .register();
 
     public static final BlockEntry<RFDFlammableRotatedPillarBlock> STRIPPED_COLA_LOG =
             RatatouilleFriedDelights.REGISTRATE
                     .block("stripped_cola_log", RFDFlammableRotatedPillarBlock::new)
-                    .tag(BlockTags.LOGS)
-                    .tag(BlockTags.LOGS_THAT_BURN)
-                    .tag(BlockTags.OVERWORLD_NATURAL_LOGS)
+                    .tag(RFDTags.AllBlockTags.COLA_LOGS.tag)
                     .tag(STRIPPED_LOGS.tag)
                     .initialProperties(() -> Blocks.OAK_LOG) // 拷贝属性
                     .properties(p -> p.strength(2.0F).sound(SoundType.WOOD)) // 可以额外改
                     .blockstate((c, p) -> p.axisBlock(c.getEntry())) //原木state注册
                     .transform(axeOnly())
                     .item()
-                    .tag(ItemTags.LOGS)
-                    .tag(ItemTags.LOGS_THAT_BURN)
+                    .tag(RFDTags.AllItemTags.COLA_LOGS.tag)
+                    .tag(RFDTags.AllItemTags.STRIPPED_LOGS.tag)
                     .build()
                     .register();
 
     public static final BlockEntry<RFDFlammableRotatedPillarBlock> STRIPPED_COLA_WOOD =
             RatatouilleFriedDelights.REGISTRATE
                     .block("stripped_cola_wood", RFDFlammableRotatedPillarBlock::new)
-                    .tag(BlockTags.LOGS)
-                    .tag(BlockTags.LOGS_THAT_BURN)
-                    .tag(BlockTags.OVERWORLD_NATURAL_LOGS)
+                    .tag(RFDTags.AllBlockTags.COLA_LOGS.tag)
                     .tag(STRIPPED_WOOD.tag)
+                    .tag(RFDTags.AllBlockTags.STRIPPED_WOODS.tag)
                     .initialProperties(() -> Blocks.OAK_WOOD) // 拷贝属性
                     .properties(p -> p.strength(2.0F).sound(SoundType.WOOD)) // 可以额外改
                     .transform(axeOnly())
                     .item()
-                    .tag(ItemTags.LOGS)
-                    .tag(ItemTags.LOGS_THAT_BURN)
+                    .tag(RFDTags.AllItemTags.COLA_LOGS.tag)
+                    .tag(RFDTags.AllItemTags.STRIPPED_WOODS.tag)
                     .build()
                     .register();
 
@@ -187,6 +178,7 @@ public class RFDBlocks {
                     .blockstate((c, p) -> p.simpleBlock(c.getEntry(), AssetLookup.standardModel(c, p)))
                     .properties(p -> p.strength(2.0F).sound(SoundType.CHERRY_SAPLING))
                     .item()
+                    .tag(ItemTags.SAPLINGS)
                     .model(
                             (c, p) ->
                                     p.generated(c, p.modLoc("block/" + p.name(c))))

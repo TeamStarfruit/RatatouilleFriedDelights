@@ -2,14 +2,12 @@ package org.starfruit.ratatouillefrieddelights.content.drumprocessor;
 
 import com.simibubi.create.content.processing.recipe.ProcessingRecipeParams;
 import com.simibubi.create.content.processing.recipe.StandardProcessingRecipe;
-import com.simibubi.create.foundation.item.ItemHelper;
 import com.simibubi.create.foundation.recipe.IRecipeTypeInfo;
 import net.createmod.catnip.data.Pair;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.RecipeInput;
 import net.minecraft.world.level.Level;
-import org.apache.commons.lang3.mutable.MutableInt;
 
 import javax.annotation.ParametersAreNonnullByDefault;
 import java.util.List;
@@ -37,14 +35,13 @@ public abstract class DrumProcessingRecipe extends StandardProcessingRecipe<Reci
         if (inv.isEmpty())
             return false;
 
-        List<Pair<Ingredient, MutableInt>> condensedIngredients =
-                ItemHelper.condenseIngredients(ingredients);
+        List<Pair<Ingredient, Integer>> condensedIngredients = DrumIngredients.condense(ingredients);
 
         int[] extractedFromSlot = new int[inv.size()];
 
-        for (Pair<Ingredient, MutableInt> pair : condensedIngredients) {
+        for (Pair<Ingredient, Integer> pair : condensedIngredients) {
             Ingredient ingredient = pair.getFirst();
-            int requiredCount = pair.getSecond().getValue();
+            int requiredCount = pair.getSecond();
 
             for (int slot = 0; slot < inv.size() && requiredCount > 0; slot++) {
                 ItemStack stack = inv.getItem(slot);

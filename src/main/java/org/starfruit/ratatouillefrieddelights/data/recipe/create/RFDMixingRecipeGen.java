@@ -12,6 +12,7 @@ import org.forsteri.ratatouille.entry.CRItems;
 import org.starfruit.ratatouillefrieddelights.RatatouilleFriedDelights;
 import org.starfruit.ratatouillefrieddelights.entry.RFDFluids;
 import org.starfruit.ratatouillefrieddelights.entry.RFDItems;
+import org.starfruit.ratatouillefrieddelights.entry.RFDTags;
 import vectorwing.farmersdelight.common.registry.ModItems;
 
 import java.util.concurrent.CompletableFuture;
@@ -23,7 +24,7 @@ public class RFDMixingRecipeGen extends MixingRecipeGen {
             BURGER_BUN_MOLD_UNBAKED = create("burger_bun_mold_unbaked", b -> b
             .require(AllItems.WHEAT_FLOUR.get())
             .require(AllItems.WHEAT_FLOUR.get())
-            .require(RFDItems.BUTTER)
+            .require(RFDTags.AllItemTags.BUTTER.tag)
             .require(CRFluids.EGG_YOLK.get(), 250)
             .require(RFDItems.BURGER_BUN_MOLD)
             .output(RFDItems.BURGER_BUN_MOLD_UNBAKED.get(), 1)
@@ -54,7 +55,7 @@ public class RFDMixingRecipeGen extends MixingRecipeGen {
     PUFF_PASTRY = create("puff_pastry", b -> b
             .require(AllItems.WHEAT_FLOUR.get())
             .require(Items.SUGAR)
-            .require(RFDItems.BUTTER)
+            .require(RFDTags.AllItemTags.BUTTER.tag)
             .output(RFDItems.PUFF_PASTRY.get())
     ),
 

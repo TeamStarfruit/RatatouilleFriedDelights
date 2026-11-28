@@ -2,10 +2,10 @@
   "type": "ratatouille_fried_delights:tumbling",
   "ingredients": [
     {
-      "item": "ratatouille:salty_dough"
+      "tag": "c:salt_dough"
     },
     {
-      "item": "ratatouille_fried_delights:butter"
+      "tag": "c:butter"
     }
   ],
   "processing_time": 200,

@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ratatouille:salty_dough",
+    {
+      "id": "createfood:salt_dough",
+      "required": false
+    }
+  ]
+}

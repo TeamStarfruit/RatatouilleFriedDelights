@@ -71,9 +71,9 @@ public final class RFDStandardRecipeGen extends BaseRecipeProvider {
                             .requires(RFDItems.COLA_FRUITS)
             ),
             COLA_PLANKS = create(RFDBlocks.COLA_PLANKS).returns(4)
-                    .unlockedBy(RFDBlocks.COLA_LOG::asItem) // mandatory
+                    .unlockedByTag(() -> RFDTags.AllItemTags.COLA_LOGS.tag)
                     .viaShapeless(b -> b
-                            .requires(RFDBlocks.COLA_LOG)
+                            .requires(RFDTags.AllItemTags.COLA_LOGS.tag)
                     ),
             SECRET_SEASONING_POWDER = create(RFDItems.SECRET_SEASONING_POWDER).returns(5)
                     .unlockedBy(Items.DRIED_KELP::asItem) // mandatory

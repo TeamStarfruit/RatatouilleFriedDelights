@@ -1,9 +1,6 @@
 package org.starfruit.ratatouillefrieddelights.data.recipe.farmersdelights;
 
 import net.minecraft.data.recipes.RecipeOutput;
-import net.minecraft.world.item.crafting.Ingredient;
-import org.starfruit.ratatouillefrieddelights.entry.RFDItems;
-import vectorwing.farmersdelight.data.builder.CuttingBoardRecipeBuilder;
 import vectorwing.farmersdelight.data.recipe.CuttingRecipes;
 
 @SuppressWarnings("unused")

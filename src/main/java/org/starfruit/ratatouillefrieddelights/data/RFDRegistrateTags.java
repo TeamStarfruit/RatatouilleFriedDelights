@@ -5,12 +5,16 @@ import com.simibubi.create.AllTags;
 import com.simibubi.create.foundation.data.TagGen;
 import com.tterrag.registrate.providers.ProviderType;
 import com.tterrag.registrate.providers.RegistrateTagsProvider;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.material.Fluid;
 import net.neoforged.neoforge.registries.NeoForgeRegistries;
 import org.forsteri.ratatouille.entry.CRTags;
+import org.forsteri.ratatouille.entry.CRItems;
 import org.starfruit.ratatouillefrieddelights.entry.RFDBlocks;
 import org.starfruit.ratatouillefrieddelights.entry.RFDFluids;
 import org.starfruit.ratatouillefrieddelights.entry.RFDItems;
@@ -28,8 +32,16 @@ public class RFDRegistrateTags {
         RatatouilleFriedDelights.REGISTRATE.addDataGenerator(ProviderType.ENTITY_TAGS, RFDRegistrateTags::genEntityTags);
     }
 
+    @SuppressWarnings("deprecated")
     private static void genBlockTags(RegistrateTagsProvider<Block> provIn) {
+        TagGen.CreateTagsProvider<Block> prov = new TagGen.CreateTagsProvider<>(provIn, Block::builtInRegistryHolder);
 
+        prov.tag(BlockTags.LOGS)
+                .addTag(RFDTags.AllBlockTags.COLA_LOGS.tag);
+        prov.tag(BlockTags.LOGS_THAT_BURN)
+                .addTag(RFDTags.AllBlockTags.COLA_LOGS.tag);
+        prov.tag(BlockTags.OVERWORLD_NATURAL_LOGS)
+                .addTag(RFDTags.AllBlockTags.COLA_LOGS.tag);
     }
 
     @SuppressWarnings("deprecated")
@@ -77,6 +89,15 @@ public class RFDRegistrateTags {
 
         prov.tag(RFDTags.AllItemTags.RATATOUILLE_TAB_INVISIBLE.tag)
                 .addTag(RFDTags.AllItemTags.RATATOUILLE_BURGER_INGREDIENT_RENDERING_HELPER.tag);
+
+        prov.tag(ItemTags.LOGS)
+                .addTag(RFDTags.AllItemTags.COLA_LOGS.tag);
+        prov.tag(ItemTags.LOGS_THAT_BURN)
+                .addTag(RFDTags.AllItemTags.COLA_LOGS.tag);
+
+        prov.tag(RFDTags.AllItemTags.SALT_DOUGH.tag)
+                .add(CRItems.SALTY_DOUGH.get())
+                .addOptional(ResourceLocation.fromNamespaceAndPath("createfood", "salt_dough"));
 
         for (RFDTags.AllItemTags tag : RFDTags.AllItemTags.values()) {
             if (tag.alwaysDatagen) {

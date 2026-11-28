@@ -4,9 +4,11 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.UseAnim;
 
-public class DrinkableItem extends Item {
-    public DrinkableItem(Properties properties) {
-        super(properties);
+import java.util.function.Supplier;
+
+public class DrinkableItem extends RemainderConsumableItem {
+    public DrinkableItem(Properties properties, Supplier<Item> remainder) {
+        super(properties, remainder);
     }
 
     @Override

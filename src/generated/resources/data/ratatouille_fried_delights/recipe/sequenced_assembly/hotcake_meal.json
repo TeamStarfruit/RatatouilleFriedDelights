@@ -48,7 +48,7 @@
           "item": "ratatouille_fried_delights:unprocessed_hotcake_meal"
         },
         {
-          "item": "ratatouille_fried_delights:butter"
+          "tag": "c:butter"
         }
       ],
       "results": [

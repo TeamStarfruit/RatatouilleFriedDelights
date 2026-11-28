@@ -14,11 +14,11 @@ import com.simibubi.create.foundation.recipe.IRecipeTypeInfo;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.world.item.Items;
-import org.forsteri.ratatouille.entry.CRItems;
 import org.starfruit.ratatouillefrieddelights.RatatouilleFriedDelights;
 import org.starfruit.ratatouillefrieddelights.content.drumprocessor.TumblingRecipe;
 import org.starfruit.ratatouillefrieddelights.entry.RFDItems;
 import org.starfruit.ratatouillefrieddelights.entry.RFDRecipeTypes;
+import org.starfruit.ratatouillefrieddelights.entry.RFDTags;
 import vectorwing.farmersdelight.common.registry.ModItems;
 
 import java.util.ArrayList;
@@ -57,8 +57,8 @@ public class TumblingRecipeGen extends StandardProcessingRecipeGen<TumblingRecip
             DOUGH_RING = this.create(
                     "dough_ring",
                     b -> b
-                            .require(CRItems.SALTY_DOUGH.get())
-                            .require(RFDItems.BUTTER.get())
+                            .require(RFDTags.AllItemTags.SALT_DOUGH.tag)
+                            .require(RFDTags.AllItemTags.BUTTER.tag)
                             .output(RFDItems.DOUGH_RING.get())
                             .duration(200)
             ),

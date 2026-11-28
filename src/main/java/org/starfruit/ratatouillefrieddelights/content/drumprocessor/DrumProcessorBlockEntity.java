@@ -37,7 +37,6 @@ import net.neoforged.neoforge.items.IItemHandlerModifiable;
 import net.neoforged.neoforge.items.ItemHandlerHelper;
 import net.neoforged.neoforge.items.ItemStackHandler;
 import net.neoforged.neoforge.items.wrapper.CombinedInvWrapper;
-import org.apache.commons.lang3.mutable.MutableInt;
 import org.starfruit.ratatouillefrieddelights.entry.RFDBlockEntityTypes;
 import org.starfruit.ratatouillefrieddelights.entry.RFDRecipeTypes;
 import net.neoforged.neoforge.items.wrapper.RecipeWrapper;
@@ -215,14 +214,13 @@ public class DrumProcessorBlockEntity extends KineticBlockEntity {
         }
 
 
-        List<Pair<Ingredient, MutableInt>> condensedIngredients =
-                ItemHelper.condenseIngredients(lastRecipe.getIngredients());
+        List<Pair<Ingredient, Integer>> condensedIngredients = DrumIngredients.condense(lastRecipe.getIngredients());
 
         int[] extractedFromSlot = new int[inputInv.getSlots()];
 
-        for (Pair<Ingredient, MutableInt> pair : condensedIngredients) {
+        for (Pair<Ingredient, Integer> pair : condensedIngredients) {
             Ingredient ingredient = pair.getFirst();
-            int requiredCount = pair.getSecond().getValue();
+            int requiredCount = pair.getSecond();
 
             for (int slot = 0; slot < inputInv.getSlots() && requiredCount > 0; slot++) {
                 ItemStack stack = inputInv.getStackInSlot(slot);
@@ -232,11 +230,18 @@ public class DrumProcessorBlockEntity extends KineticBlockEntity {
                 if (ingredient.test(stack)) {
                     int available = stack.getCount() - extractedFromSlot[slot];
                     int toExtract = Math.min(requiredCount, available);
-
-                    ItemStack extracted = inputInv.extractItem(slot, toExtract, false);
-                    requiredCount -= extracted.getCount();
+                    extractedFromSlot[slot] += toExtract;
+                    requiredCount -= toExtract;
                 }
             }
+
+            if (requiredCount > 0)
+                return;
+        }
+
+        for (int slot = 0; slot < extractedFromSlot.length; slot++) {
+            if (extractedFromSlot[slot] > 0)
+                inputInv.extractItem(slot, extractedFromSlot[slot], false);
         }
 
         this.lastRecipe.rollResults(level.random).forEach((stack) -> {

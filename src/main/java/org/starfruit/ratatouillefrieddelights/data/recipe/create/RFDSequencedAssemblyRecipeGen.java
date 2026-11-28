@@ -16,6 +16,7 @@ import org.starfruit.ratatouillefrieddelights.RatatouilleFriedDelights;
 import org.starfruit.ratatouillefrieddelights.entry.RFDBlocks;
 import org.starfruit.ratatouillefrieddelights.entry.RFDFluids;
 import org.starfruit.ratatouillefrieddelights.entry.RFDItems;
+import org.starfruit.ratatouillefrieddelights.entry.RFDTags;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -34,7 +35,7 @@ public class RFDSequencedAssemblyRecipeGen extends SequencedAssemblyRecipeGen {
                     .require(RFDItems.PANCAKE.get())
             )
             .addStep(DeployerApplicationRecipe::new, rb -> rb
-                    .require(RFDItems.BUTTER.get())
+                    .require(RFDTags.AllItemTags.BUTTER.tag)
             )
             .addStep(FillingRecipe::new, rb -> rb
                     .require(AllFluids.HONEY.get(), 100)

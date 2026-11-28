@@ -73,7 +73,7 @@ public class ContinuousFryerRenderer extends KineticBlockEntityRenderer<Continuo
 
             PoseStack localTransforms = new PoseStack();
             var msr = TransformStack.of(localTransforms);
-            VertexConsumer vb = buffer.getBuffer(RenderType.solid());
+            VertexConsumer vb = buffer.getBuffer(RenderType.cutout());
             float renderTick = AnimationTickHolder.getRenderTime(be.getLevel());
 
             msr.center()
@@ -82,6 +82,7 @@ public class ContinuousFryerRenderer extends KineticBlockEntityRenderer<Continuo
                     .rotateXDegrees(0)
                     .uncenter();
 
+            if (RFDPartialModels.FRYER_BELT.get() != null) {
             for (boolean bottom : Iterate.trueAndFalse) {
 
                 PartialModel beltPartial = RFDPartialModels.FRYER_BELT;
@@ -93,7 +94,7 @@ public class ContinuousFryerRenderer extends KineticBlockEntityRenderer<Continuo
 
                 // UV shift
                 float speed = be.getSpeed();
-                if (speed != 0) {
+                if (speed != 0 && spriteShift != null && spriteShift.getTarget() != null) {
                     float time = renderTick * axisDirection.getStep();
                     if (!sideways && alongX)
                         speed = -speed;
@@ -116,6 +117,7 @@ public class ContinuousFryerRenderer extends KineticBlockEntityRenderer<Continuo
                         .transform(localTransforms)
                         .renderInto(ms, vb);
 
+            }
             }
 
         }

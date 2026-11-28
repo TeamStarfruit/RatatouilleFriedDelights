@@ -64,7 +64,13 @@ public class RFDTags {
         RATATOUILLE_BURGER_INGREDIENTS,
         RATATOUILLE_TAB_INVISIBLE,
         RATATOUILLE_BURGER_INGREDIENT_RENDERING_HELPER,
-        RATATOUILLE_ICE_CREAM;
+        RATATOUILLE_ICE_CREAM,
+        COLA_LOGS(MOD, "cola_logs"),
+        STRIPPED_LOGS(COMMON, "stripped_logs"),
+        STRIPPED_WOODS(COMMON, "stripped_woods"),
+        BUTTER(COMMON, "butter"),
+        BUTTER_COMPAT(COMMON, "butter_compat"),
+        SALT_DOUGH(COMMON, "salt_dough");
 
         public final TagKey<Item> tag;
         public final boolean alwaysDatagen;
@@ -113,6 +119,8 @@ public class RFDTags {
 
         STRIPPED_LOGS(COMMON),
         STRIPPED_WOOD(COMMON),
+        STRIPPED_WOODS(COMMON, "stripped_woods"),
+        COLA_LOGS(MOD, "cola_logs"),
         ;
 
         public final TagKey<Block> tag;

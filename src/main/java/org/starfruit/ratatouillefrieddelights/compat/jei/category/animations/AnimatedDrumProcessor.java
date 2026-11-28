@@ -21,10 +21,12 @@ public class AnimatedDrumProcessor extends AnimatedKinetics {
         matrixStack.translate(3, 11, 0);
         matrixStack.mulPose(Axis.XP.rotationDegrees(-22.5F));
         matrixStack.mulPose(Axis.YP.rotationDegrees(-22.5F));
-        blockElement(RFDPartialModels.DRUM)
-                .rotateBlock(getCurrentAngle() * 2, 0, 0)
-                .scale(scale)
-                .render(graphics);
+        if (RFDPartialModels.DRUM.get() != null) {
+            blockElement(RFDPartialModels.DRUM)
+                    .rotateBlock(getCurrentAngle() * 2, 0, 0)
+                    .scale(scale)
+                    .render(graphics);
+        }
         matrixStack.popPose();
 
         matrixStack.translate(-2, 18, 0);
