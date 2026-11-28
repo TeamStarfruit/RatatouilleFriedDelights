@@ -73,7 +73,7 @@ public class ContinuousFryerRenderer extends KineticBlockEntityRenderer<Continuo
 
             PoseStack localTransforms = new PoseStack();
             var msr = TransformStack.of(localTransforms);
-            VertexConsumer vb = buffer.getBuffer(RenderType.cutout());
+            VertexConsumer vb = buffer.getBuffer(RenderType.solid());
             float renderTick = AnimationTickHolder.getRenderTime(be.getLevel());
 
             msr.center()

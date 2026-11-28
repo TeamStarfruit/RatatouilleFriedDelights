@@ -94,6 +94,7 @@ public class FryingCategory extends CreateRecipeCategory<FryingRecipe> {
         stack.pushPose();
         stack.translate(blockX - 8, blockY - 5, 0);
         fryer.draw(gui, blockX - 18, blockY - 24);
+        stack.popPose();
 
         HeatCondition requiredHeat = recipe.getRequiredHeat();
         boolean noHeat = requiredHeat == HeatCondition.NONE;

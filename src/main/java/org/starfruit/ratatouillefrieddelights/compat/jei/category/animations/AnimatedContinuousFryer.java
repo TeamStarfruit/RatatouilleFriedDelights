@@ -19,6 +19,10 @@ public class AnimatedContinuousFryer extends AnimatedKinetics {
 
         renderPartial(graphics, RFDPartialModels.FRYER_AXIS, scale);
         renderPartial(graphics, RFDPartialModels.FRYER_BELT, scale);
+        matrixStack.popPose();
+
+        matrixStack.pushPose();
+        matrixStack.translate(xOffset, yOffset, 0);
         blockElement(RFDBlocks.CONTINUOUS_FRYER.getDefaultState())
                 .rotateBlock(22.5, 22.5, 0)
                 .scale(scale)
