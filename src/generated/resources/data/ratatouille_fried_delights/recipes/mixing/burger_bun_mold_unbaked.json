@@ -8,7 +8,7 @@
       "item": "create:wheat_flour"
     },
     {
-      "item": "ratatouille_fried_delights:butter"
+      "tag": "c:butter"
     },
     {
       "item": "ratatouille_fried_delights:burger_bun_mold"

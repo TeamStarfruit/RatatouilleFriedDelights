@@ -5,9 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "ratatouille_fried_delights:cola_log"
-            ]
+            "tag": "ratatouille_fried_delights:cola_logs"
           }
         ]
       },

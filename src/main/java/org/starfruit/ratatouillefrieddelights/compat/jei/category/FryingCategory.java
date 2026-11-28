@@ -9,7 +9,6 @@ import com.simibubi.create.content.processing.recipe.HeatCondition;
 import com.simibubi.create.content.processing.recipe.ProcessingOutput;
 import com.simibubi.create.foundation.fluid.FluidIngredient;
 import com.simibubi.create.foundation.gui.AllGuiTextures;
-import com.simibubi.create.foundation.item.ItemHelper;
 import com.simibubi.create.foundation.utility.CreateLang;
 import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
 import mezz.jei.api.gui.ingredient.IRecipeSlotsView;
@@ -22,9 +21,9 @@ import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraftforge.fluids.FluidStack;
-import org.apache.commons.lang3.mutable.MutableInt;
 import org.starfruit.ratatouillefrieddelights.compat.jei.category.animations.AnimatedContinuousFryer;
 import org.starfruit.ratatouillefrieddelights.content.continuousfryer.FryingRecipe;
+import org.starfruit.ratatouillefrieddelights.content.drumprocessor.DrumIngredients;
 import org.starfruit.ratatouillefrieddelights.entry.RFDBlocks;
 import org.starfruit.ratatouillefrieddelights.entry.RFDPartialModels;
 
@@ -42,13 +41,13 @@ public class FryingCategory extends CreateRecipeCategory<FryingRecipe> {
 
     @Override
     public void setRecipe(IRecipeLayoutBuilder builder, FryingRecipe recipe, IFocusGroup focuses) {
-        List<Pair<Ingredient, MutableInt>> condensedIngredients = ItemHelper.condenseIngredients(recipe.getIngredients());
+        List<Pair<Ingredient, Integer>> condensedIngredients = DrumIngredients.condense(recipe.getIngredients());
         if (!condensedIngredients.isEmpty()) {
-            Pair<Ingredient, MutableInt> pair = condensedIngredients.get(0);
+            Pair<Ingredient, Integer> pair = condensedIngredients.get(0);
             List<ItemStack> stacks = new ArrayList<>();
             for (ItemStack itemStack : pair.getFirst().getItems()) {
                 ItemStack copy = itemStack.copy();
-                copy.setCount(pair.getSecond().getValue());
+                copy.setCount(pair.getSecond());
                 stacks.add(copy);
             }
             builder.addSlot(RecipeIngredientRole.INPUT, 20, 35 + Y_OFFSET + INPUT_Y_ADJUST)
@@ -94,6 +93,7 @@ public class FryingCategory extends CreateRecipeCategory<FryingRecipe> {
         stack.pushPose();
         stack.translate(blockX - 8, blockY - 5, 0);
         fryer.draw(gui, blockX - 18, blockY - 24);
+        stack.popPose();
 
         HeatCondition requiredHeat = recipe.getRequiredHeat();
         boolean noHeat = requiredHeat == HeatCondition.NONE;

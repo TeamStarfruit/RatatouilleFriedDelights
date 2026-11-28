@@ -29,6 +29,7 @@ public class RFDTags {
 
         MOD(RatatouilleFriedDelights.MOD_ID, false, true),
         FORGE("forge"),
+        COMMON("c"),
         TIC("tconstruct"),
         QUARK("quark"),
         GS("galosphere"),
@@ -64,7 +65,16 @@ public class RFDTags {
         RATATOUILLE_TAB_INVISIBLE,
         RATATOUILLE_BURGER_INGREDIENT_RENDERING_HELPER,
         RATATOUILLE_ICE_CREAM,
-        CONCRETES;
+        CONCRETES,
+        COLA_LOGS(NameSpace.MOD, "cola_logs"),
+        STRIPPED_LOGS(NameSpace.FORGE, "stripped_logs"),
+        STRIPPED_WOOD(NameSpace.FORGE, "stripped_wood"),
+        BUTTER(NameSpace.COMMON, "butter"),
+        BUTTER_COMPAT(NameSpace.COMMON, "butter_compat"),
+        SALT_DOUGH(NameSpace.COMMON, "salt_dough"),
+        SALT(NameSpace.COMMON, "salt"),
+        CHEESES(NameSpace.COMMON, "cheeses"),
+        CHEESE_SLICE(NameSpace.COMMON, "cheese_slice");
 
         public final TagKey<Item> tag;
         public final boolean alwaysDatagen;
@@ -112,6 +122,7 @@ public class RFDTags {
     public enum RFDBlockTags {
         STRIPPED_LOGS(NameSpace.FORGE),
         STRIPPED_WOOD(NameSpace.FORGE),
+        COLA_LOGS(NameSpace.MOD, "cola_logs"),
         ;
 
         public final TagKey<Block> tag;

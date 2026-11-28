@@ -3,7 +3,6 @@ package org.starfruit.ratatouillefrieddelights.compat.jei.category;
 import com.simibubi.create.compat.jei.category.CreateRecipeCategory;
 import com.simibubi.create.content.processing.recipe.ProcessingOutput;
 import com.simibubi.create.foundation.gui.AllGuiTextures;
-import com.simibubi.create.foundation.item.ItemHelper;
 import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
 import mezz.jei.api.gui.ingredient.IRecipeSlotsView;
 import mezz.jei.api.recipe.IFocusGroup;
@@ -12,9 +11,9 @@ import net.createmod.catnip.data.Pair;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
-import org.apache.commons.lang3.mutable.MutableInt;
 import org.starfruit.ratatouillefrieddelights.compat.jei.category.animations.AnimatedDrumProcessor;
 import org.starfruit.ratatouillefrieddelights.content.drumprocessor.CoatingRecipe;
+import org.starfruit.ratatouillefrieddelights.content.drumprocessor.DrumIngredients;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -28,17 +27,17 @@ public class CoatingCategory extends CreateRecipeCategory<CoatingRecipe> {
 
     @Override
     public void setRecipe(IRecipeLayoutBuilder builder, CoatingRecipe recipe, IFocusGroup focuses) {
-        List<Pair<Ingredient, MutableInt>> condensedIngredients = ItemHelper.condenseIngredients(recipe.getIngredients());
+        List<Pair<Ingredient, Integer>> condensedIngredients = DrumIngredients.condense(recipe.getIngredients());
 
         int size = condensedIngredients.size();
         int xOffset = size < 3 ? (3 - size) * 19 / 2 : 0;
         int i = 0;
 
-        for (Pair<Ingredient, MutableInt> pair : condensedIngredients) {
+        for (Pair<Ingredient, Integer> pair : condensedIngredients) {
             List<ItemStack> stacks = new ArrayList<>();
             for (ItemStack itemStack : pair.getFirst().getItems()) {
                 ItemStack copy = itemStack.copy();
-                copy.setCount(pair.getSecond().getValue());
+                copy.setCount(pair.getSecond());
                 stacks.add(copy);
             }
 

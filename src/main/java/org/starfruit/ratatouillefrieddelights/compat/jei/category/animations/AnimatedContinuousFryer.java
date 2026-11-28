@@ -17,19 +17,22 @@ public class AnimatedContinuousFryer extends AnimatedKinetics {
         matrixStack.translate(xOffset, yOffset, 0);
         AllGuiTextures.JEI_SHADOW.render(graphics, -15, -4);
 
-        matrixStack.translate(0, 0, 0);
-        blockElement(RFDPartialModels.FRYER_AXIS)
-                .rotateBlock(22.5F, 22.5F, 0)
-                .scale(scale)
-                .render(graphics);
+        if (RFDPartialModels.FRYER_AXIS.get() != null) {
+            blockElement(RFDPartialModels.FRYER_AXIS)
+                    .rotateBlock(22.5F, 22.5F, 0)
+                    .scale(scale)
+                    .render(graphics);
+        }
 
-        matrixStack.translate(0, 0, 0);
-        blockElement(RFDPartialModels.FRYER_BELT)
-                .rotateBlock(22.5, 22.5, 0)
-                .scale(scale)
-                .render(graphics);
+        if (RFDPartialModels.FRYER_BELT.get() != null) {
+            blockElement(RFDPartialModels.FRYER_BELT)
+                    .rotateBlock(22.5, 22.5, 0)
+                    .scale(scale)
+                    .render(graphics);
+        }
         matrixStack.popPose();
 
+        matrixStack.pushPose();
         matrixStack.translate(xOffset, yOffset, 0);
         blockElement(RFDBlocks.CONTINUOUS_FRYER.getDefaultState())
                 .rotateBlock(22.5, 22.5, 0)

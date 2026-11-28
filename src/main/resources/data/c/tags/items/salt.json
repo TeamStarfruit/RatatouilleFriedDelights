@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "ratatouille:salt",
+    {
+      "id": "createfood:salt",
+      "required": false
+    }
+  ]
+}

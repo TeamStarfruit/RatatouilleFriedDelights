@@ -81,64 +81,52 @@ public class RFDBlocks {
     public static final BlockEntry<RFDFlammableRotatedPillarBlock> COLA_LOG =
             RatatouilleFriedDelights.REGISTRATE
                     .block("cola_log", RFDFlammableRotatedPillarBlock::new)
-                    .tag(BlockTags.LOGS)
-                    .tag(BlockTags.LOGS_THAT_BURN)
-                    .tag(BlockTags.OVERWORLD_NATURAL_LOGS)
+                    .tag(RFDTags.RFDBlockTags.COLA_LOGS.tag)
                     .initialProperties(() -> Blocks.OAK_LOG) // ?
                     .properties(p -> p.strength(2.0F).sound(SoundType.WOOD)) // ?
                     .blockstate((c, p) -> p.axisBlock(c.getEntry())) //state
                     .transform(axeOnly())
                     .item()
-                    .tag(ItemTags.LOGS)
-                    .tag(ItemTags.LOGS_THAT_BURN)
+                    .tag(RFDTags.RFDItemTags.COLA_LOGS.tag)
                     .build()
                     .register();
 
     public static final BlockEntry<RFDFlammableRotatedPillarBlock> COLA_WOOD =
             RatatouilleFriedDelights.REGISTRATE
                     .block("cola_wood", RFDFlammableRotatedPillarBlock::new)
-                    .tag(BlockTags.LOGS)
-                    .tag(BlockTags.LOGS_THAT_BURN)
-                    .tag(BlockTags.OVERWORLD_NATURAL_LOGS)
+                    .tag(RFDTags.RFDBlockTags.COLA_LOGS.tag)
                     .initialProperties(() -> Blocks.OAK_WOOD) // ?
                     .properties(p -> p.strength(2.0F).sound(SoundType.WOOD)) // ?
                     .transform(axeOnly())
                     .item()
-                    .tag(ItemTags.LOGS)
-                    .tag(ItemTags.LOGS_THAT_BURN)
+                    .tag(RFDTags.RFDItemTags.COLA_LOGS.tag)
                     .build()
                     .register();
 
     public static final BlockEntry<RFDFlammableRotatedPillarBlock> STRIPPED_COLA_LOG =
             RatatouilleFriedDelights.REGISTRATE
                     .block("stripped_cola_log", RFDFlammableRotatedPillarBlock::new)
-                    .tag(BlockTags.LOGS)
-                    .tag(BlockTags.LOGS_THAT_BURN)
-                    .tag(BlockTags.OVERWORLD_NATURAL_LOGS)
+                    .tag(RFDTags.RFDBlockTags.COLA_LOGS.tag)
                     .tag(RFDTags.RFDBlockTags.STRIPPED_LOGS.tag)
                     .initialProperties(() -> Blocks.OAK_LOG) // ?
                     .properties(p -> p.strength(2.0F).sound(SoundType.WOOD)) // ?
                     .blockstate((c, p) -> p.axisBlock(c.getEntry())) //state
                     .transform(axeOnly())
                     .item()
-                    .tag(ItemTags.LOGS)
-                    .tag(ItemTags.LOGS_THAT_BURN)
+                    .tag(RFDTags.RFDItemTags.COLA_LOGS.tag)
                     .build()
                     .register();
 
     public static final BlockEntry<RFDFlammableRotatedPillarBlock> STRIPPED_COLA_WOOD =
             RatatouilleFriedDelights.REGISTRATE
                     .block("stripped_cola_wood", RFDFlammableRotatedPillarBlock::new)
-                    .tag(BlockTags.LOGS)
-                    .tag(BlockTags.LOGS_THAT_BURN)
-                    .tag(BlockTags.OVERWORLD_NATURAL_LOGS)
+                    .tag(RFDTags.RFDBlockTags.COLA_LOGS.tag)
                     .tag(RFDTags.RFDBlockTags.STRIPPED_WOOD.tag)
                     .initialProperties(() -> Blocks.OAK_WOOD) // ?
                     .properties(p -> p.strength(2.0F).sound(SoundType.WOOD)) // ?
                     .transform(axeOnly())
                     .item()
-                    .tag(ItemTags.LOGS)
-                    .tag(ItemTags.LOGS_THAT_BURN)
+                    .tag(RFDTags.RFDItemTags.COLA_LOGS.tag)
                     .build()
                     .register();
 

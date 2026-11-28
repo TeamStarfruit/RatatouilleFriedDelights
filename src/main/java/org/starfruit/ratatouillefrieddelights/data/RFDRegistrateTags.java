@@ -6,7 +6,8 @@ import com.simibubi.create.AllTags;
 import com.simibubi.create.foundation.data.TagGen;
 import com.tterrag.registrate.providers.ProviderType;
 import com.tterrag.registrate.providers.RegistrateTagsProvider;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
@@ -29,7 +30,10 @@ public class RFDRegistrateTags {
     }
 
     private static void genBlockTags(RegistrateTagsProvider<Block> provIn) {
-
+        TagGen.CreateTagsProvider<Block> prov = new TagGen.CreateTagsProvider<>(provIn, Block::builtInRegistryHolder);
+        prov.tag(BlockTags.LOGS).addTag(RFDTags.RFDBlockTags.COLA_LOGS.tag);
+        prov.tag(BlockTags.LOGS_THAT_BURN).addTag(RFDTags.RFDBlockTags.COLA_LOGS.tag);
+        prov.tag(BlockTags.OVERWORLD_NATURAL_LOGS).addTag(RFDTags.RFDBlockTags.COLA_LOGS.tag);
     }
 
     @SuppressWarnings("deprecated")
@@ -77,6 +81,9 @@ public class RFDRegistrateTags {
 
         prov.tag(RFDTags.RFDItemTags.RATATOUILLE_TAB_INVISIBLE.tag)
                 .addTag(RFDTags.RFDItemTags.RATATOUILLE_BURGER_INGREDIENT_RENDERING_HELPER.tag);
+
+        prov.tag(ItemTags.LOGS).addTag(RFDTags.RFDItemTags.COLA_LOGS.tag);
+        prov.tag(ItemTags.LOGS_THAT_BURN).addTag(RFDTags.RFDItemTags.COLA_LOGS.tag);
 
         prov.tag(RFDTags.RFDItemTags.CONCRETES.tag)
                 .add(

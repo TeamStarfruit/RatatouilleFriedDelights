@@ -7,7 +7,8 @@
   "refmap": "ratatouille_fried_delights.refmap.json",
   "mixins": [
     "BurgerAssemblyMixin",
-    "BurgerSaucingMixin"
+    "BurgerSaucingMixin",
+    "DemolderMoldStackMixin"
   ],
   "injectors": {
     "defaultRequire": 1

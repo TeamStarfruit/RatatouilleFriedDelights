@@ -17,15 +17,17 @@ public class AnimatedDrumProcessor extends AnimatedKinetics {
         matrixStack.translate(xOffset, yOffset, 0);
         AllGuiTextures.JEI_SHADOW.render(graphics, -16, 13);
 
-        matrixStack.pushPose();
-        matrixStack.translate(3, 11, 0);
-        matrixStack.mulPose(Axis.XP.rotationDegrees(-22.5F));
-        matrixStack.mulPose(Axis.YP.rotationDegrees(-22.5F));
-        blockElement(RFDPartialModels.DRUM)
-                .rotateBlock(getCurrentAngle() * 2, 0, 0)
-                .scale(scale)
-                .render(graphics);
-        matrixStack.popPose();
+        if (RFDPartialModels.DRUM.get() != null) {
+            matrixStack.pushPose();
+            matrixStack.translate(3, 11, 0);
+            matrixStack.mulPose(Axis.XP.rotationDegrees(-22.5F));
+            matrixStack.mulPose(Axis.YP.rotationDegrees(-22.5F));
+            blockElement(RFDPartialModels.DRUM)
+                    .rotateBlock(getCurrentAngle() * 2, 0, 0)
+                    .scale(scale)
+                    .render(graphics);
+            matrixStack.popPose();
+        }
 
         matrixStack.translate(-2, 18, 0);
         blockElement(RFDBlocks.DRUM_PROCESSOR.getDefaultState())

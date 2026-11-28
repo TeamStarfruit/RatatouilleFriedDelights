@@ -62,8 +62,8 @@ public class RFDTumblingRecipeGen extends TumblingRecipeGen {
             DOUGH_RING = this.create(
                     "dough_ring",
                     b -> b
-                            .require(CRItems.SALTY_DOUGH.get())
-                            .require(RFDItems.BUTTER.get())
+                            .require(RFDTags.RFDItemTags.SALT_DOUGH.tag)
+                            .require(RFDTags.RFDItemTags.BUTTER.tag)
                             .output(RFDItems.DOUGH_RING.get())
                             .duration(100)
             ),

@@ -3,7 +3,7 @@
   "heatRequirement": "heated",
   "ingredients": [
     {
-      "item": "ratatouille:salt"
+      "tag": "c:salt"
     },
     {
       "amount": 1000,

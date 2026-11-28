@@ -14,6 +14,7 @@ import org.forsteri.ratatouille.entry.CRItems;
 import org.starfruit.ratatouillefrieddelights.RatatouilleFriedDelights;
 import org.starfruit.ratatouillefrieddelights.entry.RFDFluids;
 import org.starfruit.ratatouillefrieddelights.entry.RFDItems;
+import org.starfruit.ratatouillefrieddelights.entry.RFDTags;
 import vectorwing.farmersdelight.common.registry.ModItems;
 import vectorwing.farmersdelight.common.tag.ForgeTags;
 
@@ -26,7 +27,7 @@ public class RFDMixingRecipeGen extends MixingRecipeGen {
             BURGER_BUN_MOLD_UNBAKED = create("burger_bun_mold_unbaked", b -> b
             .require(AllItems.WHEAT_FLOUR.get())
             .require(AllItems.WHEAT_FLOUR.get())
-            .require(RFDItems.BUTTER)
+            .require(RFDTags.RFDItemTags.BUTTER.tag)
             .require(CRFluids.EGG_YOLK.get(), 250)
             .require(RFDItems.BURGER_BUN_MOLD)
             .output(RFDItems.BURGER_BUN_MOLD_UNBAKED.get(), 1)
@@ -34,14 +35,14 @@ public class RFDMixingRecipeGen extends MixingRecipeGen {
 
     RAW_CHEESE = create("raw_cheese", b -> b
             .require(Tags.Fluids.MILK, 1000)
-            .require(CRItems.SALT)
+            .require(RFDTags.RFDItemTags.SALT.tag)
             .output(RFDItems.RAW_CHEESE.get())
             .requiresHeat(HeatCondition.HEATED)
     ),
 
     RAW_FISH_FILLET = create("raw_fish_fillet", b -> b
             .require(CRFluids.EGG_YOLK.get(), 250)
-            .require(CRItems.SALT)
+            .require(RFDTags.RFDItemTags.SALT.tag)
             .require(ForgeTags.RAW_FISHES)
             .output(RFDItems.RAW_FISH_FILLET.get())
     ),
@@ -49,7 +50,7 @@ public class RFDMixingRecipeGen extends MixingRecipeGen {
     RAW_CHICKEN_NUGGETS = create("raw_chicken_nuggets", b -> b
             .require(AllItems.WHEAT_FLOUR.get())
             .require(CRFluids.EGG_YOLK.get(), 250)
-            .require(CRItems.SALT)
+            .require(RFDTags.RFDItemTags.SALT.tag)
             .require(ModItems.CHICKEN_CUTS.get())
             .output(RFDItems.RAW_CHICKEN_NUGGETS.get())
             ),
@@ -57,7 +58,7 @@ public class RFDMixingRecipeGen extends MixingRecipeGen {
     PUFF_PASTRY = create("puff_pastry", b -> b
             .require(AllItems.WHEAT_FLOUR.get())
             .require(Items.SUGAR)
-            .require(RFDItems.BUTTER)
+            .require(RFDTags.RFDItemTags.BUTTER.tag)
             .output(RFDItems.PUFF_PASTRY.get())
     ),
 

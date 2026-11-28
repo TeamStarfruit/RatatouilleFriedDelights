@@ -2,7 +2,7 @@
   "type": "create:mixing",
   "ingredients": [
     {
-      "item": "ratatouille:salt"
+      "tag": "c:salt"
     },
     {
       "tag": "forge:raw_fishes"

@@ -85,11 +85,15 @@ public class ContinuousFryerRenderer extends KineticBlockEntityRenderer<Continuo
             for (boolean bottom : Iterate.trueAndFalse) {
 
                 PartialModel beltPartial = RFDPartialModels.FRYER_BELT;
+                if (beltPartial.get() == null)
+                    continue;
 
                 SuperByteBuffer beltBuffer = CachedBuffers.partial(beltPartial, blockState)
                         .light(light);
 
                 SpriteShiftEntry spriteShift = RFDSpriteShifts.FRYER_BELT;
+                if (spriteShift == null || spriteShift.getTarget() == null)
+                    continue;
 
                 // UV shift
                 float speed = be.getSpeed();
