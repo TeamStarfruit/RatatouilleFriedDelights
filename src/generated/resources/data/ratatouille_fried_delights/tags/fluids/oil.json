@@ -7,6 +7,14 @@
       "required": false
     },
     {
+      "id": "createfood:vegetable_oil",
+      "required": false
+    },
+    {
+      "id": "createfood:flowing_vegetable_oil",
+      "required": false
+    },
+    {
       "id": "create_bic_bit:frying_oil",
       "required": false
     },

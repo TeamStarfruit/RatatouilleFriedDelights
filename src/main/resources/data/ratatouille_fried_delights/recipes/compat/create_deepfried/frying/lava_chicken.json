@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create_deepfried"
+    }
+  ],
+  "type": "ratatouille_fried_delights:frying",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "item": "minecraft:chicken"
+    },
+    {
+      "amount": 125,
+      "fluid": "minecraft:lava"
+    }
+  ],
+  "processingTime": 100,
+  "results": [
+    {
+      "item": "create_deepfried:lava_chicken"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create_bic_bit"
+    }
+  ],
+  "type": "create_bic_bit:deep_frying",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "item": "ratatouille_fried_delights:breaded_original_drumstick"
+    },
+    {
+      "amount": 125,
+      "fluidTag": "ratatouille_fried_delights:oil"
+    }
+  ],
+  "processingTime": 200,
+  "results": [
+    {
+      "item": "ratatouille_fried_delights:original_chicken_drumstick"
+    }
+  ]
+}

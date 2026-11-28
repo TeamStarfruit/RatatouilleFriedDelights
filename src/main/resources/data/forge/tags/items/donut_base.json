@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "ratatouille_fried_delights:fried_donut",
+    {
+      "id": "createfood:donut_base",
+      "required": false
+    }
+  ]
+}

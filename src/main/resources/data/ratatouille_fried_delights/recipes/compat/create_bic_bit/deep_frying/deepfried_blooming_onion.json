@@ -1,0 +1,33 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create_deepfried"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create_bic_bit"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "create_bic_bit:deep_frying",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "amount": 125,
+      "fluidTag": "ratatouille_fried_delights:oil"
+    }
+  ],
+  "processingTime": 100,
+  "results": [
+    {
+      "item": "create_deepfried:blooming_onion"
+    }
+  ]
+}

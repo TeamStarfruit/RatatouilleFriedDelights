@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "createfood"
+    }
+  ],
+  "type": "ratatouille_fried_delights:frying",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "tag": "forge:pita_bread"
+    },
+    {
+      "amount": 100,
+      "fluidTag": "ratatouille_fried_delights:oil"
+    }
+  ],
+  "processingTime": 100,
+  "results": [
+    {
+      "item": "createfood:fried_pita_bread"
+    }
+  ]
+}

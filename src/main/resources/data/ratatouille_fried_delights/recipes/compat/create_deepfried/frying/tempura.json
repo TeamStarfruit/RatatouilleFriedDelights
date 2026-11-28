@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create_deepfried"
+    }
+  ],
+  "type": "ratatouille_fried_delights:frying",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "item": "create_deepfried:raw_tempura"
+    },
+    {
+      "amount": 100,
+      "fluidTag": "ratatouille_fried_delights:oil"
+    }
+  ],
+  "processingTime": 100,
+  "results": [
+    {
+      "item": "create_deepfried:tempura"
+    }
+  ]
+}

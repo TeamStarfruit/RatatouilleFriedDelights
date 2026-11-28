@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "ratatouille_fried_delights:onion_rings",
+    {
+      "id": "create_deepfried:onion_rings",
+      "required": false
+    }
+  ]
+}

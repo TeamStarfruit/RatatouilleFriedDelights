@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "createfood"
+    }
+  ],
+  "type": "ratatouille_fried_delights:frying",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "tag": "forge:raw_fish_sticks"
+    },
+    {
+      "amount": 100,
+      "fluidTag": "ratatouille_fried_delights:oil"
+    }
+  ],
+  "processingTime": 100,
+  "results": [
+    {
+      "item": "createfood:fish_sticks"
+    }
+  ]
+}

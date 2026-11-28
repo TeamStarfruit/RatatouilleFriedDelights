@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "ratatouille_fried_delights:chicken_nuggets",
+    {
+      "id": "createfood:chicken_nuggets",
+      "required": false
+    },
+    {
+      "id": "create_deepfried:chicken_nuggets",
+      "required": false
+    }
+  ]
+}

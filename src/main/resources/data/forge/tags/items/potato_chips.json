@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "ratatouille_fried_delights:french_fries",
+    {
+      "id": "createfood:potato_chips",
+      "required": false
+    }
+  ]
+}

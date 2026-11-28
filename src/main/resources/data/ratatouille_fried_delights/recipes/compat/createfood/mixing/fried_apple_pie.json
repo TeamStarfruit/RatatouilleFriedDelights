@@ -1,0 +1,24 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "createfood"
+    }
+  ],
+  "type": "create:mixing",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "item": "ratatouille_fried_delights:raw_apple_pie"
+    },
+    {
+      "amount": 125,
+      "fluidTag": "ratatouille_fried_delights:oil"
+    }
+  ],
+  "results": [
+    {
+      "item": "ratatouille_fried_delights:fried_apple_pie"
+    }
+  ]
+}

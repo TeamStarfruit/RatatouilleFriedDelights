@@ -6,6 +6,7 @@ import com.simibubi.create.AllTags;
 import com.simibubi.create.foundation.data.TagGen;
 import com.tterrag.registrate.providers.ProviderType;
 import com.tterrag.registrate.providers.RegistrateTagsProvider;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.entity.EntityType;
@@ -119,6 +120,8 @@ public class RFDRegistrateTags {
         prov.tag(RFDTags.RFDFluidTags.OIL.tag)
                 .add(RFDFluids.SUNFLOWER_OIL.get().getFlowing(), RFDFluids.SUNFLOWER_OIL.get().getSource())
                 .addOptional(FluidRegistry.FRYING_OIL.getId())
+                .addOptional(new ResourceLocation("createfood", "vegetable_oil"))
+                .addOptional(new ResourceLocation("createfood", "flowing_vegetable_oil"))
                 .addOptional(Objects.requireNonNull(ForgeRegistries.FLUID_TYPES.get().getKey(FluidRegistry.FRYING_OIL.get().getFlowing().getFluidType())))
                 .addOptional(Objects.requireNonNull(ForgeRegistries.FLUID_TYPES.get().getKey(FluidRegistry.FRYING_OIL.get().getSource().getFluidType())));
     }
