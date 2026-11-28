@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_deepfried"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_bic_bit"
+    }
+  ],
+  "type": "ratatouille_fried_delights:frying",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "create_bic_bit:sweet_dough"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 100,
+      "tag": "ratatouille_fried_delights:oil"
+    }
+  ],
+  "processing_time": 100,
+  "results": [
+    {
+      "id": "create_deepfried:berliner"
+    }
+  ]
+}
