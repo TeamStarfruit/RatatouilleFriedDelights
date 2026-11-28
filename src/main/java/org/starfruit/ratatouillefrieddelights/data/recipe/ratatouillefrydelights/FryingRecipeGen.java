@@ -18,7 +18,7 @@ public class FryingRecipeGen extends StandardProcessingRecipeGen<FryingRecipe> {
     GeneratedRecipe
             FRIED_APPLE_PIE = this.create("fried_apple_pie",
             b -> b
-                    .require(RFDItems.RAW_APPLE_PIE.get())
+                    .require(RFDTags.AllItemTags.RAW_APPLE_PIE.tag)
                     .require(RFDTags.RFDFluidTags.OIL.tag, 100)
                     .requiresHeat(HeatCondition.HEATED)
                     .output(RFDItems.FRIED_APPLE_PIE.get())
@@ -34,7 +34,7 @@ public class FryingRecipeGen extends StandardProcessingRecipeGen<FryingRecipe> {
 
     FRENCH_FRIES = this.create("french_fries",
             b -> b
-                    .require(RFDItems.RAW_POTATO_STICKS.get())
+                    .require(RFDTags.AllItemTags.SLICED_POTATO.tag)
                     .require(RFDTags.RFDFluidTags.OIL.tag, 100)
                     .requiresHeat(HeatCondition.HEATED)
                     .output(RFDItems.FRENCH_FRIES.get())
@@ -66,7 +66,7 @@ public class FryingRecipeGen extends StandardProcessingRecipeGen<FryingRecipe> {
 
     FRIED_DONUT = this.create("fried_donut",
             b -> b
-                    .require(RFDItems.DOUGH_RING.get())
+                    .require(RFDTags.AllItemTags.PASTRY_BASE.tag)
                     .require(RFDTags.RFDFluidTags.OIL.tag, 100)
                     .requiresHeat(HeatCondition.HEATED)
                     .output(RFDItems.FRIED_DONUT.get())

@@ -3,7 +3,7 @@
   "heat_requirement": "heated",
   "ingredients": [
     {
-      "item": "ratatouille_fried_delights:raw_apple_pie"
+      "tag": "c:raw_apple_pie"
     },
     {
       "type": "neoforge:tag",

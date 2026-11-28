@@ -70,7 +70,10 @@ public class RFDTags {
         STRIPPED_WOODS(COMMON, "stripped_woods"),
         BUTTER(COMMON, "butter"),
         BUTTER_COMPAT(COMMON, "butter_compat"),
-        SALT_DOUGH(COMMON, "salt_dough");
+        SALT_DOUGH(COMMON, "salt_dough"),
+        PASTRY_BASE(COMMON, "pastry_base"),
+        SLICED_POTATO(COMMON, "sliced_potato"),
+        RAW_APPLE_PIE(COMMON, "raw_apple_pie");
 
         public final TagKey<Item> tag;
         public final boolean alwaysDatagen;

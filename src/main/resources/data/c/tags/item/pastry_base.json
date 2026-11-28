@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "ratatouille_fried_delights:dough_ring",
+    {
+      "id": "createfood:pastry_base",
+      "required": false
+    }
+  ]
+}

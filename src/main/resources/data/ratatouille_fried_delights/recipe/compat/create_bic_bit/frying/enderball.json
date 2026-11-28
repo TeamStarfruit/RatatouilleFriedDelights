@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_bic_bit"
+    }
+  ],
+  "type": "ratatouille_fried_delights:frying",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "minecraft:ender_pearl"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 125,
+      "tag": "ratatouille_fried_delights:oil"
+    }
+  ],
+  "processing_time": 100,
+  "results": [
+    {
+      "id": "create_bic_bit:enderball"
+    }
+  ]
+}
