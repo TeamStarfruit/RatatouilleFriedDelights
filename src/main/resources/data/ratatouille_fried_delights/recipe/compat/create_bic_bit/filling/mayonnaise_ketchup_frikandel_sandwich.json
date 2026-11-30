@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_bic_bit"
+    }
+  ],
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "create_bic_bit:mayonnaise_topped_frikandel_sandwich"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "c:ketchup"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_bic_bit:mayonnaise_ketchup_topped_frikandel_sandwich"
+    }
+  ]
+}

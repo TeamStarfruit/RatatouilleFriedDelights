@@ -5,6 +5,7 @@ import com.simibubi.create.AllTags;
 import com.simibubi.create.foundation.data.TagGen;
 import com.tterrag.registrate.providers.ProviderType;
 import com.tterrag.registrate.providers.RegistrateTagsProvider;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.ItemTags;
@@ -12,7 +13,6 @@ import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.material.Fluid;
-import net.neoforged.neoforge.registries.NeoForgeRegistries;
 import org.forsteri.ratatouille.entry.CRTags;
 import org.forsteri.ratatouille.entry.CRItems;
 import org.starfruit.ratatouillefrieddelights.entry.RFDBlocks;
@@ -21,8 +21,6 @@ import org.starfruit.ratatouillefrieddelights.entry.RFDItems;
 import org.starfruit.ratatouillefrieddelights.RatatouilleFriedDelights;
 import org.starfruit.ratatouillefrieddelights.entry.RFDTags;
 import vectorwing.farmersdelight.common.registry.ModItems;
-
-import java.util.Objects;
 
 public class RFDRegistrateTags {
     public static void addGenerators() {
@@ -112,9 +110,8 @@ public class RFDRegistrateTags {
 
         prov.tag(RFDTags.RFDFluidTags.OIL.tag)
                 .add(RFDFluids.SUNFLOWER_OIL.get().getSource())
-                .addOptional(FluidRegistry.FRYING_OIL.getId())
-                .addOptional(ResourceLocation.fromNamespaceAndPath("createfood", "vegetable_oil"))
-                .addOptional(Objects.requireNonNull(NeoForgeRegistries.FLUID_TYPES.getKey(FluidRegistry.FRYING_OIL.get().getSource().getFluidType())));
+                .addOptional(BuiltInRegistries.FLUID.getKey(FluidRegistry.FRYING_OIL.get().getSource()))
+                .addOptional(ResourceLocation.fromNamespaceAndPath("createfood", "vegetable_oil"));
     }
     private static void genEntityTags(RegistrateTagsProvider<EntityType<?>> provIn) {}
 }
