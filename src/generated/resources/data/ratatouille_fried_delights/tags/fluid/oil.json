@@ -1,17 +1,8 @@
 {
   "values": [
-    "ratatouille_fried_delights:flowing_sunflower_oil",
     "ratatouille_fried_delights:sunflower_oil",
     {
-      "id": "create_bic_bit:flowing_frying_oil",
-      "required": false
-    },
-    {
       "id": "createfood:vegetable_oil",
-      "required": false
-    },
-    {
-      "id": "createfood:flowing_vegetable_oil",
       "required": false
     },
     {

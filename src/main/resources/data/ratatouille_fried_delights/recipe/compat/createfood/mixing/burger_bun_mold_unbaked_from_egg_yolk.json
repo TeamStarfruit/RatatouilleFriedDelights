@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createfood"
+    }
+  ],
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "create:wheat_flour"
+    },
+    {
+      "item": "create:wheat_flour"
+    },
+    {
+      "tag": "c:butter"
+    },
+    {
+      "item": "ratatouille_fried_delights:burger_bun_mold"
+    },
+    {
+      "tag": "c:egg_yolk"
+    }
+  ],
+  "results": [
+    {
+      "id": "ratatouille_fried_delights:burger_bun_mold_unbaked"
+    }
+  ]
+}

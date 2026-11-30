@@ -2,13 +2,8 @@
   "replace": false,
   "values": [
     "ratatouille_fried_delights:sunflower_oil",
-    "ratatouille_fried_delights:flowing_sunflower_oil",
     {
       "id": "createfood:vegetable_oil",
-      "required": false
-    },
-    {
-      "id": "createfood:flowing_vegetable_oil",
       "required": false
     }
   ]

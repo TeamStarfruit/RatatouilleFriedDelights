@@ -2,9 +2,9 @@
   "type": "create:mixing",
   "ingredients": [
     {
-      "type": "neoforge:single",
+      "type": "neoforge:tag",
       "amount": 500,
-      "fluid": "ratatouille_fried_delights:sunflower_oil"
+      "tag": "ratatouille_fried_delights:oil"
     },
     {
       "type": "neoforge:single",

@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_bic_bit"
+    }
+  ],
+  "type": "create_bic_bit:deep_frying",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "create_bic_bit:raw_churros"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 125,
+      "tag": "ratatouille_fried_delights:oil"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_bic_bit:churros"
+    }
+  ]
+}

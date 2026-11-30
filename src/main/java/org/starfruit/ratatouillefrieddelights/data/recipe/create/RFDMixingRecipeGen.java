@@ -82,7 +82,7 @@ public class RFDMixingRecipeGen extends MixingRecipeGen {
 //    ),
 
     MAYONNAISE = create("mayonnaise", b -> b
-            .require(RFDFluids.SUNFLOWER_OIL.get(), 500)
+            .require(RFDTags.RFDFluidTags.OIL.tag, 500)
             .require(CRFluids.EGG_YOLK.get(), 500)
             .output(RFDFluids.MAYONNAISE.get(), 1000)
     ),

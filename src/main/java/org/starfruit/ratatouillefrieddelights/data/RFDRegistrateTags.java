@@ -111,11 +111,9 @@ public class RFDRegistrateTags {
         TagGen.CreateTagsProvider<Fluid> prov = new TagGen.CreateTagsProvider<>(provIn, Fluid::builtInRegistryHolder);
 
         prov.tag(RFDTags.RFDFluidTags.OIL.tag)
-                .add(RFDFluids.SUNFLOWER_OIL.get().getFlowing(), RFDFluids.SUNFLOWER_OIL.get().getSource())
+                .add(RFDFluids.SUNFLOWER_OIL.get().getSource())
                 .addOptional(FluidRegistry.FRYING_OIL.getId())
                 .addOptional(ResourceLocation.fromNamespaceAndPath("createfood", "vegetable_oil"))
-                .addOptional(ResourceLocation.fromNamespaceAndPath("createfood", "flowing_vegetable_oil"))
-                .addOptional(Objects.requireNonNull(NeoForgeRegistries.FLUID_TYPES.getKey(FluidRegistry.FRYING_OIL.get().getFlowing().getFluidType())))
                 .addOptional(Objects.requireNonNull(NeoForgeRegistries.FLUID_TYPES.getKey(FluidRegistry.FRYING_OIL.get().getSource().getFluidType())));
     }
     private static void genEntityTags(RegistrateTagsProvider<EntityType<?>> provIn) {}

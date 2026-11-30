@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createfood"
+    }
+  ],
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "ratatouille:salt"
+    },
+    {
+      "tag": "c:foods/raw_fish"
+    },
+    {
+      "tag": "c:egg_yolk"
+    }
+  ],
+  "results": [
+    {
+      "id": "ratatouille_fried_delights:raw_fish_fillet"
+    }
+  ]
+}
