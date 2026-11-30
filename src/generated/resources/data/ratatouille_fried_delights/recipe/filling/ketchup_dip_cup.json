@@ -5,9 +5,9 @@
       "item": "create:cardboard"
     },
     {
-      "type": "neoforge:single",
+      "type": "neoforge:tag",
       "amount": 250,
-      "fluid": "ratatouille_fried_delights:ketchup"
+      "tag": "c:ketchup"
     }
   ],
   "results": [

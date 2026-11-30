@@ -5,9 +5,9 @@
       "item": "minecraft:sea_pickle"
     },
     {
-      "type": "neoforge:single",
+      "type": "neoforge:tag",
       "amount": 1000,
-      "fluid": "ratatouille_fried_delights:mayonnaise"
+      "tag": "c:mayonnaise"
     }
   ],
   "results": [

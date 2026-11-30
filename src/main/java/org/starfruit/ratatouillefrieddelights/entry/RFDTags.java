@@ -177,7 +177,9 @@ public class RFDTags {
 
     public enum RFDFluidTags {
 
-        OIL(MOD);
+        OIL(MOD),
+        KETCHUP(COMMON),
+        MAYONNAISE(COMMON);
 
         public final TagKey<Fluid> tag;
 

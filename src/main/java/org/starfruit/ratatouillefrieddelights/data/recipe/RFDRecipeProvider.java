@@ -12,6 +12,7 @@ import org.starfruit.ratatouillefrieddelights.data.recipe.farmersdelights.FDCutt
 import org.starfruit.ratatouillefrieddelights.data.recipe.ratatouille.*;
 import org.starfruit.ratatouillefrieddelights.data.recipe.create.*;
 import org.jetbrains.annotations.NotNull;
+import org.starfruit.ratatouillefrieddelights.data.recipe.ratatouillefrydelights.BurgerSaucingRecipeGen;
 import org.starfruit.ratatouillefrieddelights.data.recipe.ratatouillefrydelights.CoatingRecipeGen;
 import org.starfruit.ratatouillefrieddelights.data.recipe.ratatouillefrydelights.FryingRecipeGen;
 import org.starfruit.ratatouillefrieddelights.data.recipe.ratatouillefrydelights.TumblingRecipeGen;
@@ -44,6 +45,7 @@ public final class RFDRecipeProvider extends RecipeProvider {
         GENERATORS.add(new RFDMixingRecipeGen(output, registries));
         GENERATORS.add(new RFDDeployingRecipeGen(output, registries));
 
+        GENERATORS.add(new BurgerSaucingRecipeGen(output, registries));
         GENERATORS.add(new CoatingRecipeGen(output, registries));
         GENERATORS.add(new TumblingRecipeGen(output, registries));
         GENERATORS.add(new FryingRecipeGen(output, registries));

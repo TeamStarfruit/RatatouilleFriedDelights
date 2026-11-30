@@ -88,7 +88,7 @@ public class RFDMixingRecipeGen extends MixingRecipeGen {
     ),
 
     TARTAR_SAUCE = create("tartar_sauce", b -> b
-            .require(RFDFluids.MAYONNAISE.get(), 1000)
+            .require(RFDTags.RFDFluidTags.MAYONNAISE.tag, 1000)
             .require(Items.SEA_PICKLE)
             .output(RFDFluids.TARTAR_SAUCE.get(), 1000)
     ),

@@ -1,5 +1,5 @@
 {
-  "type": "ratatouille_fried_delights:burger_saucing",
+  "type": "create:filling",
   "ingredients": [
     {
       "tag": "ratatouille_fried_delights:burger_base"

@@ -13,6 +13,7 @@ import org.starfruit.ratatouillefrieddelights.RatatouilleFriedDelights;
 import org.starfruit.ratatouillefrieddelights.entry.RFDBlocks;
 import org.starfruit.ratatouillefrieddelights.entry.RFDFluids;
 import org.starfruit.ratatouillefrieddelights.entry.RFDItems;
+import org.starfruit.ratatouillefrieddelights.entry.RFDTags;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -69,7 +70,7 @@ public class RFDFillingRecipeGen extends FillingRecipeGen {
     ),
 
     KETCHUP_DIP_CUP = create("ketchup_dip_cup", b -> b
-            .require(RFDFluids.KETCHUP.get(), 250)
+            .require(RFDTags.RFDFluidTags.KETCHUP.tag, 250)
             .require(AllItems.CARDBOARD.get())
             .output(RFDBlocks.KETCHUP_DIP_CUP.get())
     ),
