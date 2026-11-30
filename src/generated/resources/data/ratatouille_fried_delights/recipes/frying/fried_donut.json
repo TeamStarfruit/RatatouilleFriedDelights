@@ -3,7 +3,7 @@
   "heatRequirement": "heated",
   "ingredients": [
     {
-      "item": "ratatouille_fried_delights:dough_ring"
+      "tag": "c:pastry_base"
     },
     {
       "amount": 100,

@@ -22,7 +22,7 @@ version = mod_version
 group = mod_group_id
 
 base {
-    archivesName = mod_id
+    archivesName = "${mod_id}-${minecraft_version}"
 }
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
@@ -126,8 +126,9 @@ dependencies {
     compileOnly(fg.deobf("mezz.jei:jei-${minecraft_version}-forge-api:${jei_version}"))
     runtimeOnly(fg.deobf("mezz.jei:jei-${minecraft_version}-forge:${jei_version}"))
 
-    implementation fg.deobf("curse.maven:create-bitterballen-918751:7270573")
-    implementation fg.deobf("curse.maven:create-deepfried-990016:7270586")
+    implementation fg.deobf("curse.maven:create-bitterballen-918751:8853656")
+    implementation fg.deobf("curse.maven:create-deepfried-990016:9223978")
+    compileOnly fg.deobf("curse.maven:create-food-959439:8314411")
 }
 
 tasks.named('processResources', ProcessResources).configure {

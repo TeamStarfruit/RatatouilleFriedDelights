@@ -1,0 +1,13 @@
+{
+  "values": [
+    "ratatouille_fried_delights:mayonnaise",
+    {
+      "id": "create_bic_bit:mayonnaise",
+      "required": false
+    },
+    {
+      "id": "createfood:mayonnaise",
+      "required": false
+    }
+  ]
+}

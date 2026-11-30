@@ -1,0 +1,40 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 0.35,
+  "ingredients": [
+    {
+      "tag": "c:flours/wheat"
+    },
+    {
+      "tag": "c:sugar"
+    },
+    {
+      "tag": "c:eggs"
+    },
+    {
+      "item": "ratatouille_fried_delights:sunflower_seed_oil_bottle"
+    },
+    {
+      "tag": "c:cooking_milk_bucket"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "container": {
+    "count": 1,
+    "item": "minecraft:bucket"
+  },
+  "result": {
+    "count": 1,
+    "item": "createfood:muffin_batter_bucket"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "createfood"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ]
+}

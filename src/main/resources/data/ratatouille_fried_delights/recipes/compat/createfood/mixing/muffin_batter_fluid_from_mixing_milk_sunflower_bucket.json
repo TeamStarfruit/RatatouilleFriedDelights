@@ -1,0 +1,39 @@
+{
+  "type": "create:mixing",
+  "requiredSpeed": 32,
+  "ingredients": [
+    {
+      "type": "fluid_tag",
+      "amount": 1000,
+      "fluid_tag": "c:cooking_milk"
+    },
+    {
+      "tag": "c:sugar"
+    },
+    {
+      "tag": "c:flours/wheat"
+    },
+    {
+      "tag": "c:eggs"
+    },
+    {
+      "item": "ratatouille_fried_delights:sunflower_oil_bucket"
+    }
+  ],
+  "results": [
+    {
+      "amount": 1000,
+      "fluid": "createfood:muffin_batter"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "createfood"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

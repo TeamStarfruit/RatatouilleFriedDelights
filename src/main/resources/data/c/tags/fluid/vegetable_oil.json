@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "ratatouille_fried_delights:sunflower_oil",
+    {
+      "id": "createfood:vegetable_oil",
+      "required": false
+    }
+  ]
+}

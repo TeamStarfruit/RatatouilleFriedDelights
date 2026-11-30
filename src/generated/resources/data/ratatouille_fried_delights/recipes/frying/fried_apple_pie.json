@@ -3,7 +3,7 @@
   "heatRequirement": "heated",
   "ingredients": [
     {
-      "item": "ratatouille_fried_delights:raw_apple_pie"
+      "tag": "c:raw_apple_pie"
     },
     {
       "amount": 100,

@@ -124,6 +124,16 @@ public class RFDRegistrateTags {
                 .addOptional(new ResourceLocation("createfood", "flowing_vegetable_oil"))
                 .addOptional(Objects.requireNonNull(ForgeRegistries.FLUID_TYPES.get().getKey(FluidRegistry.FRYING_OIL.get().getFlowing().getFluidType())))
                 .addOptional(Objects.requireNonNull(ForgeRegistries.FLUID_TYPES.get().getKey(FluidRegistry.FRYING_OIL.get().getSource().getFluidType())));
+
+        prov.tag(RFDTags.RFDFluidTags.KETCHUP.tag)
+                .add(RFDFluids.KETCHUP.get().getSource())
+                .addOptional(new ResourceLocation("create_bic_bit", "ketchup"))
+                .addOptional(new ResourceLocation("createfood", "ketchup"));
+
+        prov.tag(RFDTags.RFDFluidTags.MAYONNAISE.tag)
+                .add(RFDFluids.MAYONNAISE.get().getSource())
+                .addOptional(new ResourceLocation("create_bic_bit", "mayonnaise"))
+                .addOptional(new ResourceLocation("createfood", "mayonnaise"));
     }
     private static void genEntityTags(RegistrateTagsProvider<EntityType<?>> provIn) {}
 }

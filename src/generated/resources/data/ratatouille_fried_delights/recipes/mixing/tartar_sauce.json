@@ -6,8 +6,7 @@
     },
     {
       "amount": 1000,
-      "fluid": "ratatouille_fried_delights:mayonnaise",
-      "nbt": {}
+      "fluidTag": "c:mayonnaise"
     }
   ],
   "results": [

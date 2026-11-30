@@ -3,7 +3,7 @@
   "heatRequirement": "heated",
   "ingredients": [
     {
-      "item": "ratatouille_fried_delights:raw_potato_sticks"
+      "tag": "c:sliced_potato"
     },
     {
       "amount": 100,

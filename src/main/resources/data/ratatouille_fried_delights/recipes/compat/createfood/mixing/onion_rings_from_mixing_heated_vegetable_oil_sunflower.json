@@ -1,0 +1,28 @@
+{
+  "type": "create:mixing",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "tag": "c:raw_onion_rings"
+    },
+    {
+      "amount": 125,
+      "fluidTag": "ratatouille_fried_delights:oil"
+    }
+  ],
+  "results": [
+    {
+      "item": "createfood:onion_rings"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "createfood"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

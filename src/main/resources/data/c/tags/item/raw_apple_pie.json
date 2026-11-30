@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "ratatouille_fried_delights:raw_apple_pie",
+    {
+      "id": "createfood:raw_apple_pie",
+      "required": false
+    }
+  ]
+}

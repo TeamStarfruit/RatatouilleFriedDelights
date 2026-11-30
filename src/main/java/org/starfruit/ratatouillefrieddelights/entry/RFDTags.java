@@ -72,6 +72,9 @@ public class RFDTags {
         BUTTER(NameSpace.COMMON, "butter"),
         BUTTER_COMPAT(NameSpace.COMMON, "butter_compat"),
         SALT_DOUGH(NameSpace.COMMON, "salt_dough"),
+        PASTRY_BASE(NameSpace.COMMON, "pastry_base"),
+        SLICED_POTATO(NameSpace.COMMON, "sliced_potato"),
+        RAW_APPLE_PIE(NameSpace.COMMON, "raw_apple_pie"),
         SALT(NameSpace.COMMON, "salt"),
         CHEESES(NameSpace.COMMON, "cheeses"),
         CHEESE_SLICE(NameSpace.COMMON, "cheese_slice");
@@ -175,7 +178,9 @@ public class RFDTags {
 
     public enum RFDFluidTags {
 
-        OIL(MOD);
+        OIL(MOD),
+        KETCHUP(NameSpace.COMMON),
+        MAYONNAISE(NameSpace.COMMON);
 
         public final TagKey<Fluid> tag;
 

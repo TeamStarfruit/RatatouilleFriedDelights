@@ -1,0 +1,24 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create_bic_bit"
+    }
+  ],
+  "type": "create_bic_bit:deep_frying",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "item": "create_bic_bit:raw_frikandel"
+    },
+    {
+      "amount": 125,
+      "fluidTag": "ratatouille_fried_delights:oil"
+    }
+  ],
+  "results": [
+    {
+      "item": "create_bic_bit:frikandel"
+    }
+  ]
+}

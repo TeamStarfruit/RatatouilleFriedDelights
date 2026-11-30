@@ -6,8 +6,7 @@
     },
     {
       "amount": 250,
-      "fluid": "ratatouille_fried_delights:ketchup",
-      "nbt": {}
+      "fluidTag": "c:ketchup"
     }
   ],
   "results": [

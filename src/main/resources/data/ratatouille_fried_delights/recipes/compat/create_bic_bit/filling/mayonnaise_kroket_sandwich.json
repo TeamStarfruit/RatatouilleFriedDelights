@@ -1,0 +1,23 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create_bic_bit"
+    }
+  ],
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "create_bic_bit:kroket_sandwich"
+    },
+    {
+      "amount": 250,
+      "fluidTag": "c:mayonnaise"
+    }
+  ],
+  "results": [
+    {
+      "item": "create_bic_bit:mayonnaise_topped_kroket_sandwich"
+    }
+  ]
+}

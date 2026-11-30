@@ -1,0 +1,31 @@
+{
+  "type": "create:mixing",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "amount": 125,
+      "fluidTag": "ratatouille_fried_delights:oil"
+    },
+    {
+      "tag": "c:pita_bread"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "item": {
+        "item": "createfood:fried_pita_bread"
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "createfood"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}
