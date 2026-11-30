@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [1.0.6]
+### Added
+- Added compatibility for Create: Food, Create: Bitterballen, and Create: Deepfried.
+
 ## [1.0.5]
 
 ### Changed
