@@ -88,11 +88,13 @@ jobs:
           name: ${{ needs.build.outputs.jar_name }}
           path: dist
 
-      - name: Publish to CurseForge
+      - name: Publish to CurseForge and Modrinth
         uses: Kir-Antipov/mc-publish@v3.3
         with:
           curseforge-id: 1383402
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
+          modrinth-id: xG1YXmVZ
+          modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
 
           files: dist/${{ needs.build.outputs.jar_name }}
 
@@ -106,13 +108,13 @@ jobs:
           game-version-filter: releases
           java: "17"
 
-          # id(relation){curseforge:project id}
+          # id(relation){curseforge:project id}{modrinth:project id}
           # required = must be installed, optional = not required
           dependencies: |
-            create(required){curseforge:328085}
-            farmersdelight(required){curseforge:398521}
-            ratatouille(required){curseforge:983234}
-            jei(optional){curseforge:238222}
-            create_bic_bit(optional){curseforge:918751}
-            create_deepfried(optional){curseforge:990016}
-            createfood(optional){curseforge:959439}
+            create(required){curseforge:328085}{modrinth:LNytGWDc}
+            farmersdelight(required){curseforge:398521}{modrinth:R2OftAxM}
+            ratatouille(required){curseforge:983234}{modrinth:XM0ifg8q}
+            jei(optional){curseforge:238222}{modrinth:u6dRKJwZ}
+            create_bic_bit(optional){curseforge:918751}{modrinth:16DuAG4k}
+            create_deepfried(optional){curseforge:990016}{modrinth:76TqKW7O}
+            createfood(optional){curseforge:959439}{modrinth:4HnO3el1}
