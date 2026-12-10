@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Fixed
+- Fixed missing translation.
+
 ## [1.0.6]
 
 ### Added
